@@ -1,0 +1,89 @@
+﻿<!--
+Ventana principal de la aplicación.
+x:Class conecta este XAML con MainWindow.xaml.cs
+-->
+
+<Window x:Class="WpfIntro.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Generador de Personajes" Height="700" Width="450">
+
+        <!-- Librerías de XAML para controles visuales 
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"-->
+
+        <!-- Librerías necesarias para características de XAML 
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"-->
+
+        <!-- Título de la ventana 
+        Title="Generador de Personajes"-->
+
+        <!-- Tamaño de la ventana 
+        Height="700"
+        Width="450"-->
+
+    <!--
+    ScrollViewer permite hacer scroll si el contenido
+    es más grande que la ventana.
+    -->
+    <ScrollViewer>
+
+        <!--
+        StackPanel organiza elementos verticalmente.
+        Margin agrega espacio alrededor.
+        -->
+        <StackPanel Margin="20">
+
+            <!-- Texto descriptivo -->
+            <TextBlock Text="Nombre del personaje:"/>
+
+            <!--
+            TextBox permite capturar texto.
+            x:Name permite acceder al control desde C#.
+            -->
+            <TextBox x:Name="txtNombre"/>
+
+            <!-- Texto descriptivo -->
+            <TextBlock Text="Clase:"/>
+
+            <!--
+            ComboBox permite seleccionar una opción.
+            -->
+            <ComboBox x:Name="cmbClase">
+
+                <!-- Opciones del ComboBox -->
+                <ComboBoxItem Content="Guerrero"/>
+                <ComboBoxItem Content="Mago"/>
+                <ComboBoxItem Content="Arquero"/>
+
+            </ComboBox>
+
+            <!--
+            CheckBox permite activar/desactivar opciones.
+            -->
+            <CheckBox x:Name="chkEspada"
+                      Content="Espada"/>
+
+            <CheckBox x:Name="chkMagia"
+                      Content="Magia"/>
+
+            <!--
+            Button ejecuta un evento al hacer clic.
+            Click conecta con el método BtnGenerar_Click
+            en C#.
+            -->
+            <Button Content="Generar"
+                    Click="BtnGenerar_Click"/>
+
+            <!--
+            Image muestra imágenes.
+            x:Name permite cambiar la imagen desde C#.
+            -->
+            <Image x:Name="imgPersonaje"
+                   Width="200"
+                   Height="200"/>
+
+            <!--
+            TextBlock muestra texto generado dinámicamente.
+            -->
+            <TextBlock x:Name="txtResultado"/>
+
+        </StackPanel>
+    </ScrollViewer>
+</Window>
