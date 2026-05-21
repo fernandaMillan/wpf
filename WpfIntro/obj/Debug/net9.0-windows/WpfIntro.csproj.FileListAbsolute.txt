@@ -17,3 +17,4 @@ C:\Users\furci\Documents\wpf\Wpfintro\obj\Debug\net9.0-windows\refint\WpfIntro.d
 C:\Users\furci\Documents\wpf\Wpfintro\obj\Debug\net9.0-windows\WpfIntro.pdb
 C:\Users\furci\Documents\wpf\Wpfintro\obj\Debug\net9.0-windows\WpfIntro.genruntimeconfig.cache
 C:\Users\furci\Documents\wpf\Wpfintro\obj\Debug\net9.0-windows\ref\WpfIntro.dll
+C:\Users\furci\Documents\wpf\wpfintro\obj\Debug\net9.0-windows\WpfIntro.sourcelink.json

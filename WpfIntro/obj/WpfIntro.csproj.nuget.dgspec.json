@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\furci\\Documents\\wpf\\Wpfintro\\WpfIntro.csproj": {}
+    "C:\\Users\\furci\\Documents\\wpf\\wpfintro\\WpfIntro.csproj": {}
   },
   "projects": {
-    "C:\\Users\\furci\\Documents\\wpf\\Wpfintro\\WpfIntro.csproj": {
+    "C:\\Users\\furci\\Documents\\wpf\\wpfintro\\WpfIntro.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\furci\\Documents\\wpf\\Wpfintro\\WpfIntro.csproj",
+        "projectUniqueName": "C:\\Users\\furci\\Documents\\wpf\\wpfintro\\WpfIntro.csproj",
         "projectName": "WpfIntro",
-        "projectPath": "C:\\Users\\furci\\Documents\\wpf\\Wpfintro\\WpfIntro.csproj",
+        "projectPath": "C:\\Users\\furci\\Documents\\wpf\\wpfintro\\WpfIntro.csproj",
         "packagesPath": "C:\\Users\\furci\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\furci\\Documents\\wpf\\Wpfintro\\obj\\",
+        "outputPath": "C:\\Users\\furci\\Documents\\wpf\\wpfintro\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "D:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

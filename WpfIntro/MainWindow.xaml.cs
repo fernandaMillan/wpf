@@ -81,7 +81,9 @@ public partial class MainWindow : Window
 
                 break;
             default:
-                imgPersonaje.Source = new BitmapImage(new Uri("https://i.scdn.co/image/ab67616d00001e02e27ec71c111b88de91a51600", UriKind.Absolute));
+                imgPersonaje.Source = new BitmapImage(
+                    new Uri("https://i.scdn.co/image/ab67616d00001e02e27ec71c111b88de91a51600", 
+                    UriKind.Absolute));
                 MessageBox.Show("Clase no reconocida. Mostrando imagen por defecto.");
                 break;
         }
